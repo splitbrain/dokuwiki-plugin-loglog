@@ -1,0 +1,9 @@
+Figyelem!
+
+A nemrég történt bejelentkezések száma meghaladta a beállított tűrésküszöböt (@INTERVAL@ percen belül @THRESHOLD@ db)!
+
+Ez a(z) @SEQUENCE@. értesítés, amely a következő időpontban lett kiadva: @NOW@
+
+Ha a sikertelen bejelentkezések sora folytatódik, akkor a következő értesítés a következő időpontban lesz kiadva: @NEXT_ALERT@
+
+A jelenlegi állapotot bejelentkezés után, a wiki adminisztrátori felületén lehet kivizsgálni.
