@@ -1,0 +1,11 @@
+Használati statisztikák az elmúlt hónapból
+
+Bejelentkezések
+
+  * sikeres bejelentkezések: @@auth_ok@@
+  * sikertelen bejelentkezési kísérletek: @@auth_fail@@
+  * bejelentkezett felhasználók száma: @@users@@
+
+Adminisztrátori eszközök
+
+@@admin_pages@@

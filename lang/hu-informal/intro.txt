@@ -1,0 +1,3 @@
+====== Heti felhasználói be- és kijelentkezések ======
+
+Alább láthatók az elmúlt 7 napban történt összes felhasználói be- és kijelentkezések. A lista alján található navigációs gombokkal lehetséges hetek között lapozni.
